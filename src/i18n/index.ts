@@ -17,6 +17,11 @@ export const ui = {
     
     'hero.title': 'Cabaret Chaotica',
     'hero.location': 'Alentejo, Portugal',
+    'site.description': 'The pink-feathered Burning Man-inspired event in Portugal',
+    'footer.iconsCredit': 'Icons:',
+    'edition.dates.2025': 'April 30 – May 5, 2025',
+    'edition.dates.2026': 'May 27 – 31, 2026',
+    'edition.dates.2027': 'May 12 – 17, 2027',
     
     'info.title': 'What is Flamingalo?',
     'info.description': 'Flamingalo is a regional burn inspired by the 10 Principles of Burning Man. For 5 days, we create a temporary city dedicated to art, self-expression, and community in the heart of Alentejo, Portugal.',
@@ -111,6 +116,11 @@ export const ui = {
     
     'hero.title': 'Cabaret Chaotica',
     'hero.location': 'Alentejo, Portugal',
+    'site.description': 'O evento de penas cor-de-rosa inspirado no Burning Man, em Portugal',
+    'footer.iconsCredit': 'Ícones:',
+    'edition.dates.2025': '30 de abril – 5 de maio de 2025',
+    'edition.dates.2026': '27 – 31 de maio de 2026',
+    'edition.dates.2027': '12 – 17 de maio de 2027',
     
     'info.title': 'O que é o Flamingalo?',
     'info.description': 'Flamingalo é um burn regional inspirado nos 10 Princípios do Burning Man. Por 5 dias, criamos uma cidade temporária dedicada à arte, autoexpressão e comunidade no coração do Alentejo, Portugal.',
@@ -188,7 +198,7 @@ export const ui = {
     'survivalGuide.button2025': 'Guia de Sobrevivência 2025',
     'survivalGuide.button2026': 'Guia de Sobrevivência 2026',
     'survivalGuide.button2027': 'Guia de Sobrevivência 2027',
-    'survivalGuide.comingSoon2027': 'O guia de 2027 chega em breve – enquanto isso, este botão abre o guia de 2026.',
+    'survivalGuide.comingSoon2027': 'O guia de 2027 estará disponível em breve – até lá, este botão abre o guia de 2026.',
     
     'getInvolved.title': 'Participe',
     'getInvolved.paragraph1': 'Junte-se a nós para eclodir esta maravilha de co-criação de um ninho de fogo e vê-la alçar voo.',

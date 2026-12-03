@@ -1,6 +1,6 @@
 ---
 title: "Flickets are Live! 🔥🔥"
-date: 2024-12-11
+date: 2025-12-11
 author: Flamingalo ORG
 authorImage: "/blog/flamingalo-avatar.png"
 image: "/blog/Flickets_post.png"
@@ -44,7 +44,7 @@ Secure your spot now and relax. No last-minute rushing, no sold-out panic, no FO
 ## 📅 Important Dates
 
 **Event Dates:** May 27–31, 2026  
-**Early Bird Deadline:** End of December 2024  
+**Early Bird Deadline:** End of December 2025  
 **Location:** Alentejo, Portugal 🇵🇹
 
 ## 🦩 What's Included?
@@ -108,7 +108,7 @@ This is a **self-reliant** event. You need to bring:
 Get connected with other Flamingalers:
 
 **Telegram:** [Join our community group](https://t.me/+8rF8c-tPM9c5MGU0)  
-**Instagram:** Follow [@flamingalo.official](https://www.instagram.com/flamingalo.official/)  
+**Instagram:** Follow [@flamingalo.pt](https://www.instagram.com/flamingalo.pt/)  
 **Facebook:** [Flamingalo Community](https://www.facebook.com/groups/flamingalo)
 
 Share your excitement, ask questions, find camp mates, coordinate rides, and start building connections before the event!

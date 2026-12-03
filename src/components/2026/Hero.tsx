@@ -8,14 +8,14 @@ interface Hero2026Props extends HeroProps {
 }
 
 export const Hero: React.FC<Hero2026Props> = ({
-  title = "Mundo Bizarro",
+  title = "Cabaret Chaotica",
   date,
   location,
   lang = 'en'
 }) => {
   const t = useTranslations(lang);
   
-  const finalDate = date || "May 27 – 31, 2026";
+  const finalDate = date || t('edition.dates.2026');
   const finalLocation = location || t('hero.location');
   return (
     <div className="hero hero-2026">

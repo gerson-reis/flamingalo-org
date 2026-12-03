@@ -13,19 +13,19 @@ export const InfoSection: React.FC<InfoSectionProps> = ({ lang = 'en' }) => {
   return (
     <section className="info-section">
       <div className="info-grid">
-        <InfoCard emoji="✨">
+        <InfoCard icons={["/icons/sparkles.svg"]}>
           <p>
-            {t('info2025.card1')} <strong>May 27 – 31, 2026</strong>.
+            {t('info2025.card1')} <strong>{t('edition.dates.2026')}</strong>.
           </p>
         </InfoCard>
 
-        <InfoCard emoji="🗺">
+        <InfoCard icons={["/icons/portugal-alentejo.svg"]}>
           <p>
             {t('info2025.card2')}
           </p>
         </InfoCard>
 
-        <InfoCard emoji="🪩">
+        <InfoCard icons={["/icons/mirror-ball.svg"]}>
           <p>
             {t('info2025.card3.part1')}{' '}
             <a 
@@ -39,7 +39,7 @@ export const InfoSection: React.FC<InfoSectionProps> = ({ lang = 'en' }) => {
           </p>
         </InfoCard>
 
-        <InfoCard emoji="🦩🐓">
+        <InfoCard icons={["/icons/flamingo.svg", "/icons/rooster.svg"]}>
           <p>
             {t('info2025.card4')}
           </p>

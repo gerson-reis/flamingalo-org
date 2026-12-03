@@ -30,7 +30,7 @@ const sortedPosts = allPosts.sort((a, b) =>
 <Layout title="Informações e Notícias - Flamingalo">
   <a class="skip-link" href="#content">Ir para o conteúdo</a>
   <LanguageSwitcher client:load currentLang="pt" />
-  <Header client:load lang="pt" />
+  <Header lang="pt" />
   <Menu client:load lang="pt" />
   <main id="content" class="blog-page">
     <div class="blog-header">
@@ -39,6 +39,6 @@ const sortedPosts = allPosts.sort((a, b) =>
     </div>
     <BlogFeed client:load posts={sortedPosts} lang="pt" />
   </main>
-  <Footer client:load lang="pt" />
+  <Footer lang="pt" />
 </Layout>
 

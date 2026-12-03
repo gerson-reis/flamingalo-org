@@ -102,11 +102,15 @@ Os rótulos do menu nomeiam a edição para onde apontam: o link `/2026` diz sem
 2. Constantes: `src/constants/2027/social-links.ts`
 3. Página principal: `src/pages/2027/index.astro` (e `src/pages/index.astro` para `/`)
 
-> **Datas do evento:** ficam em `components/{ano}/Hero.tsx` (data do banner) e `components/{ano}/InfoSection.tsx` (primeiro cartão). O `EVENT_INFO` em `constants/2025` e `constants/2026` não é usado por nenhum componente.
+> **Datas do evento:** ficam em `src/i18n/index.ts`, nas chaves `edition.dates.<ano>` (blocos `en` e `pt`); o banner (`components/<ano>/Hero.tsx`) e o primeiro cartão (`components/<ano>/InfoSection.tsx`) leem-nas daí. O `EVENT_INFO` em `constants/2025` e `constants/2026` não é usado por nenhum componente.
 >
 > **Guia de Sobrevivência 2027:** por enquanto o botão abre o guia de 2026, com uma nota "em breve" (`survivalGuide.comingSoon2027`). Quando o guia de 2027 existir, atualize `guideUrl` em `components/2027/SurvivalGuide.tsx` e remova a nota.
 >
-> **Visual de 2027:** enquanto não houver arte do tema 2027, o hero usa fundo rosa e um título em texto (`.hero.hero-2027` e `.hero h1.hero-title-2027` em `global.css`, `<h1 className="hero-title-2027">` em `components/2027/Hero.tsx`). Quando a arte chegar, é aí que se troca.
+> **Identidade visual de 2027 ("Birds of Play"):** o hero usa o panorama `public/birds-of-play-pano.jpg`, que desliza continuamente (`@keyframes scroll-banner-2027` em `global.css`), e o título `public/birds-of-play-title.png`, recortado do cartaz 4:5. Os originais estão na pasta partilhada da equipa no Google Drive.
+>
+> **Cartões das redes sociais:** `constants/<ano>/social-links.ts` tem uma lista por idioma (`en` e `pt`), porque os cartões aparecem nas páginas em inglês e em português.
+>
+> **Ícones dos cartões:** imagens da OpenMoji em `public/icons/` (CC BY-SA 4.0, com crédito no rodapé); o mapa de Portugal foi desenhado especificamente para o site, no mesmo estilo.
 
 ## 🔧 Estrutura de Imports
 
@@ -211,7 +215,7 @@ import { SOCIAL_LINKS } from '../../constants/2028/social-links';
 
 6. Atualizar **todos** os menus (`components/*/Menu.tsx`) para incluir o link para 2028.
 
-7. Em `src/i18n/index.ts` (blocos `en` e `pt`), adicionar `nav.2028` e `getInvolved.paragraph2.2028`.
+7. Em `src/i18n/index.ts` (blocos `en` e `pt`), adicionar `nav.2028`, `getInvolved.paragraph2.2028` e `edition.dates.2028`.
 
 8. Adicionar `export * as Components2028 from './2028';` em `src/components/index.ts`.
 

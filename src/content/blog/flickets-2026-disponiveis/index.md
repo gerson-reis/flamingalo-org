@@ -1,6 +1,6 @@
 ---
 title: "Flickets Disponíveis! 🔥🔥"
-date: 2024-12-11
+date: 2025-12-11
 author: Flamingalo ORG
 authorImage: "/blog/flamingalo-avatar.png"
 image: "/blog/Flickets_post.png"
@@ -44,7 +44,7 @@ Garanta seu lugar agora e relaxe. Sem correria de última hora, sem pânico de i
 ## 📅 Datas Importantes
 
 **Datas do Evento:** 27–31 de maio de 2026  
-**Prazo Early Bird:** Fim de dezembro de 2024  
+**Prazo Early Bird:** Fim de dezembro de 2025  
 **Local:** Alentejo, Portugal 🇵🇹
 
 ## 🦩 O Que Está Incluído?
@@ -108,7 +108,7 @@ Este é um evento de **autossuficiência**. Você precisa trazer:
 Conecte-se com outros Flamingalers:
 
 **Telegram:** [Entre no nosso grupo](https://t.me/+8rF8c-tPM9c5MGU0)  
-**Instagram:** Siga [@flamingalo.official](https://www.instagram.com/flamingalo.official/)  
+**Instagram:** Siga [@flamingalo.pt](https://www.instagram.com/flamingalo.pt/)  
 **Facebook:** [Comunidade Flamingalo](https://www.facebook.com/groups/flamingalo)
 
 Compartilhe sua empolgação, faça perguntas, encontre companheiros de camp, coordene caronas e comece a construir conexões antes do evento!

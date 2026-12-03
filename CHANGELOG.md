@@ -1,5 +1,31 @@
 # Changelog - Flamingalo Project
 
+## [Unreleased] – Birds of Play artwork and site fixes
+
+### ✨ 2027 "Birds of Play" look
+- The 2027 hero uses the official Birds of Play panorama, which scrolls in a seamless loop, and the "Birds of Play" title cut from the 4:5 poster, with a soft shadow. It is the same full height as the 2025 and 2026 heroes.
+- Links shared on WhatsApp, Telegram, Facebook and similar now show a Birds of Play preview image with the dates.
+- The info-card icons are now images (OpenMoji, plus a Portugal outline drawn for the site), so they look the same on every device. The mirror ball no longer shows as an empty square on Windows 10. Credit line in the footer.
+
+### 🌍 Portuguese pages
+- Dates, social cards, the page description and the footer are in Portuguese on the `/pt/` pages, reviewed by a native European Portuguese speaker.
+- Every page declares its real language; the English pages used to say they were Portuguese.
+
+### 🐛 Fixes
+- The 2025 hero backdrop now fills the hero instead of showing only the top of the panorama.
+- The 2026 title image is described as "Cabaret Chaotica" to screen readers (it said "Mundo Bizarro").
+- Phones: the logo no longer overlaps the EN/PT buttons, and the menu button has a white background so it shows on dark artwork.
+- 2026 flickets blog posts: the year is corrected to 2025 (post date and early-bird deadline), and the Instagram link now goes to @flamingalo.pt (@flamingalo.official does not exist).
+- The Telegram card's button names the group: "Join Flamingalo Burn".
+- The FlamingalORG card now links to the organisers' own Telegram group ("Join FlamingalORG") instead of the general Flamingalo Burn group.
+- Leftover debug logging removed from the menu.
+
+### ⚡ Speed
+- Only the menu, the language switcher and the blog search run JavaScript in the browser; everything else is plain HTML (2 interactive pieces per page instead of 7).
+
+### 🧹 Repository
+- Added `.gitignore` and stopped tracking `node_modules/` (23,412 files), the stale `dist/` and `.astro/` build output, `.DS_Store` and the old WordPress copy (`flamingalo.org/`, still in git history). The repo goes from 23,611 tracked files to about 110, and a plain `git clone` now works on Windows.
+
 ## 2026-09-24 – Flamingalo 2027 edition
 
 ### ✨ Added

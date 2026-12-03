@@ -15,7 +15,7 @@ export const Hero: React.FC<Hero2026Props> = ({
 }) => {
   const t = useTranslations(lang);
   
-  const finalDate = date || "April 30 – May 5, 2025";
+  const finalDate = date || t('edition.dates.2025');
   const finalLocation = location || t('hero.location');
   return (
     <div className="hero hero-2025">

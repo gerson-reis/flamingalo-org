@@ -1,5 +1,7 @@
 import { ui, defaultLang, type Language } from './index';
 
+export type { Language };
+
 export function getLangFromUrl(url: URL): Language {
   const [, lang] = url.pathname.split('/');
   if (lang in ui) return lang as Language;
