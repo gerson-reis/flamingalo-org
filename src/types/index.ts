@@ -23,7 +23,9 @@ export interface FooterProps {
 }
 
 export interface InfoCardProps {
-  emoji: string;
+  emoji?: string;
+  /** Icon images (decorative). Drawn as images so they look the same on every device; emoji is the fallback. */
+  icons?: string[];
   children: React.ReactNode;
 }
 

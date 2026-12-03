@@ -1,5 +1,5 @@
 import React from 'react';
-import type { SocialCardProps } from '../types';
+import type { SocialCardProps } from '../../types';
 
 export const SocialCard: React.FC<SocialCardProps> = ({
   title,

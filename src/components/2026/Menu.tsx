@@ -53,7 +53,6 @@ export const Menu: React.FC<MenuProps> = ({ lang = 'en' }) => {
   }, [isOpen]);
 
   const toggleMenu = () => {
-    console.log('Toggle menu clicked, current state:', isOpen);
     setIsOpen(!isOpen);
   };
 

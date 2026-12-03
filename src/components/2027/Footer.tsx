@@ -12,13 +12,18 @@ export const Footer: React.FC<Footer2027Props> = ({
   lang = 'en'
 }) => {
   const t = useTranslations(lang);
-  const finalDescription = description || "The pink-feathered Burning Man-inspired event in Portugal";
+  const finalDescription = description || t('site.description');
   
   return (
     <footer id="site-footer" className="site-footer">
       <div className="footer-inner">
         <div className="site-branding">
           <p className="site-description">{finalDescription}</p>
+          <p className="site-credits">
+            {t('footer.iconsCredit')}{' '}
+            <a href="https://openmoji.org" target="_blank" rel="noopener noreferrer">OpenMoji</a>{' '}
+            (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>)
+          </p>
         </div>
       </div>
     </footer>

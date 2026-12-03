@@ -24,7 +24,7 @@ export const GetInvolved: React.FC<GetInvolvedProps> = ({ lang = 'en' }) => {
           </p>
         </div>
         <div className="social-grid">
-          {SOCIAL_LINKS.map((link, index) => (
+          {SOCIAL_LINKS[lang].map((link, index) => (
             <SocialCard
               key={index}
               title={link.title}

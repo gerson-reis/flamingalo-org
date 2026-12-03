@@ -31,7 +31,7 @@ const sortedPosts = allPosts.sort((a, b) =>
   <a class="skip-link" href="#content">Skip to content</a>
   
   <LanguageSwitcher client:load currentLang="en" />
-  <Header client:load lang="en" />
+  <Header lang="en" />
   <Menu client:load lang="en" />
   
   <main id="content" class="blog-page">
@@ -45,7 +45,7 @@ const sortedPosts = allPosts.sort((a, b) =>
     <BlogFeed client:load posts={sortedPosts} lang="en" />
   </main>
   
-  <Footer client:load lang="en" />
+  <Footer lang="en" />
 </Layout>
 
 

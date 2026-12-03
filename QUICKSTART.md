@@ -19,17 +19,7 @@ cd flamingalo
 npm install
 ```
 
-> **Windows:** the repo contains an archived copy of the old WordPress site (`flamingalo.org/`) whose filenames contain `?`, which Windows can't create, so a plain `git clone` fails at checkout. Clone without that folder instead:
->
-> ```bash
-> git clone --no-checkout <repository-url> flamingalo && cd flamingalo
-> git config core.protectNTFS false
-> git sparse-checkout set --cone src public backup
-> git checkout main
-> npm ci
-> ```
->
-> The sparse checkout also leaves out the committed `node_modules/`, which `npm ci` rebuilds. Run `npm ci` again after switching branches.
+> **Windows:** a plain `git clone` works. Only commits from before December 2026 still contain the old WordPress copy (`flamingalo.org/`, whose filenames contain `?`); to check one of those out on Windows, first run `git config core.protectNTFS false` and `git sparse-checkout set --cone src public backup`.
 
 ## Development
 
@@ -82,27 +72,24 @@ npm run astro        # Access Astro commands
 
 ### Event Dates
 
-Each edition keeps its dates in its own components. The current edition is 2027:
+Each edition's dates live in `src/i18n/index.ts` as `edition.dates.<year>`, in English (`en` block) and Portuguese (`pt` block). The hero and the first intro card both read them, so one edit updates both. The current edition is 2027.
 
-- **Hero date**: `src/components/2027/Hero.tsx` (`finalDate`)
-- **Intro card date**: `src/components/2027/InfoSection.tsx` (first card)
-
-Only edit the current year's folder, because the older folders power the `/2025` and `/2026` archive pages. Text shown in both languages lives in `src/i18n/index.ts` (`en` and `pt` blocks). `EVENT_INFO` in the 2025/2026 constants isn't read by any component, so editing it changes nothing.
+Never change an older year's dates when the event moves on: they power the `/2025` and `/2026` archive pages. `EVENT_INFO` in the 2025/2026 constants isn't read by any component, so editing it changes nothing.
 
 ### Social Links
 
-Edit `src/constants/2027/social-links.ts` (shared by the English and Portuguese pages):
+Edit `src/constants/2027/social-links.ts`. It holds one list per language, so change both:
 
 ```typescript
-export const SOCIAL_LINKS: SocialLink[] = [
-  {
-    title: "Instagram",
-    description: "Description...",
-    buttonText: "Instagram",
-    buttonUrl: "https://..."
-  },
-  // ...
-];
+export const SOCIAL_LINKS: Record<Language, SocialLink[]> = {
+  en: [
+    { title: "Instagram", description: "Description...", buttonText: "Instagram", buttonUrl: "https://..." },
+    // ...
+  ],
+  pt: [
+    // the same cards, in Portuguese
+  ],
+};
 ```
 
 ### Styles

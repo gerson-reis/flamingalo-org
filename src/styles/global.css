@@ -135,16 +135,25 @@ body {
   }
 }
 
+/* Narrow phones: a smaller logo keeps its white box clear of the EN/PT buttons */
+@media screen and (max-width: 400px) {
+  .custom-logo {
+    width: 140px;
+  }
+}
+
 /* Menu Button */
 .menu-button {
   position: fixed;
   top: 20px;
   right: 20px;
   z-index: 1000;
-  background: transparent;
-  border: none;
+  /* same white pill as the EN/PT buttons, so the icon shows on any hero artwork */
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid #333;
+  border-radius: 4px;
   cursor: pointer;
-  padding: 10px;
+  padding: 7px 8px;
   transition: transform 0.3s ease;
 }
 
@@ -314,18 +323,29 @@ body {
 
 .hero.hero-2025 {
   background: url('/mundo-bizarro-pano-v2.jpg') repeat-x;
+  background-size: auto 100%;
+}
+
+/* 2027 "Birds of Play" panorama (10197x1704 master, served at 7181x1200; designed to tile).
+   The loop moves exactly one image width, so it never jumps: width = 5.984 x hero height. */
+@keyframes scroll-banner-2027 {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: calc(-5.984 * max(90vh, 580px)) 0;
+  }
 }
 
 .hero.hero-2027 {
-  background: #e74c76;
-  animation: none;
-  height: 65vh;
-  min-height: 500px;
+  background: #1a1d5c url('/birds-of-play-pano.jpg') repeat-x;
+  background-size: auto 100%;
+  animation: scroll-banner-2027 140s infinite linear;
 }
 
 .hero h1.hero-title-2027 {
   position: absolute;
-  top: 110px;
+  top: 100px;
   left: 0;
   right: 0;
   /* stop at the triangle's tip: .hero::after is a 500px square, rotated, bottom -350px -> tip ~254px up */
@@ -334,13 +354,16 @@ body {
   align-items: center;
   justify-content: center;
   margin: 0;
+  padding: 0 16px;
   z-index: 1;
-  font-family: 'Amatic SC', cursive;
-  font-weight: 700;
-  font-size: clamp(64px, 9vw, 130px);
-  line-height: 1;
-  color: #fff;
-  text-align: center;
+}
+
+.hero h1.hero-title-2027 img {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 900px);
+  max-height: 100%;
+  filter: drop-shadow(0 0 12px rgba(12, 14, 48, 0.6)) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
 }
 
 .hero::after {
@@ -565,6 +588,30 @@ body {
   font-size: 40px;
   font-family: Verdana, sans-serif;
   line-height: 1;
+}
+
+.site-footer .site-branding {
+  flex-direction: column;
+  align-items: center;
+}
+
+.site-credits {
+  margin-top: 6px;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.site-credits a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.info-card-emoji img {
+  display: inline-block;
+  width: 56px;
+  height: 56px;
+  margin: 0 2px;
+  vertical-align: middle;
 }
 
 .info-card-content {

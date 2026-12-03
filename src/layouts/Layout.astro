@@ -1,19 +1,35 @@
 ---
 import '../styles/global.css';
+import { ui, defaultLang, type Language } from '../i18n';
 
 interface Props {
   title: string;
+  description?: string;
 }
 
-const { title } = Astro.props;
+const lang = (Astro.currentLocale ?? defaultLang) as Language;
+const { title, description = ui[lang]['site.description'] } = Astro.props;
+const pageUrl = new URL(Astro.url.pathname, Astro.site);
+const shareImage = new URL('/og-birds-of-play.jpg', Astro.site);
 ---
 
 <!doctype html>
-<html lang="pt">
+<html lang={lang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="The pink-feathered Burning Man-inspired event in Portugal" />
+    <meta name="description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Flamingalo" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={shareImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Flamingalo 2027: Birds of Play" />
+    <meta property="og:locale" content={lang === 'pt' ? 'pt_PT' : 'en_GB'} />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
