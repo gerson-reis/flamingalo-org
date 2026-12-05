@@ -1,6 +1,6 @@
 # Changelog - Flamingalo Project
 
-## [Unreleased] – Birds of Play artwork and site fixes
+## 2026-12-05 – Birds of Play artwork and site fixes
 
 ### ✨ 2027 "Birds of Play" look
 - The 2027 hero uses the official Birds of Play panorama, which scrolls in a seamless loop, and the "Birds of Play" title cut from the 4:5 poster, with a soft shadow. It is the same full height as the 2025 and 2026 heroes.
