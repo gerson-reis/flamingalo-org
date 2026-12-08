@@ -366,6 +366,41 @@ body {
   filter: drop-shadow(0 0 12px rgba(12, 14, 48, 0.6)) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
 }
 
+/* 2027: dates, location, "Get Flickets" button and the pre-flight note share the 254px below the title */
+.hero.hero-2027 .hero-inner {
+  height: 236px;
+  justify-content: flex-end;
+  padding-bottom: 18px;
+}
+
+.hero.hero-2027 .subtitle {
+  margin: 12px 0 6px;
+}
+
+.hero.hero-2027 .highlight {
+  margin-top: 6px;
+  max-width: min(92vw, 380px);
+}
+
+.hero .buttons {
+  margin: 0;
+}
+
+.hero .flickets-note {
+  margin: 12px 0 0;
+  font-family: "Atkinson Hyperlegible", sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #171a21;
+}
+
+.hero .flickets-note span {
+  background: yellow;
+  padding: 1px 6px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 .hero::after {
   content: '';
   display: block;
