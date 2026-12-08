@@ -76,6 +76,14 @@ Each edition's dates live in `src/i18n/index.ts` as `edition.dates.<year>`, in E
 
 Never change an older year's dates when the event moves on: they power the `/2025` and `/2026` archive pages. `EVENT_INFO` in the 2025/2026 constants isn't read by any component, so editing it changes nothing.
 
+### Get Flickets Button
+
+The pink "Get Flickets" button in the 2027 hero (homepage and `/2027`, both languages) opens the pre-flight form in a new tab. Buyers fill it in first and then receive the link to buy their flickets.
+
+- Link: `FLICKETS_FORM_URL` in `src/constants/2027/flickets.ts` (one line).
+- Button text and the note under it: `hero.getFlickets` and `hero.flicketsNote` in `src/i18n/index.ts` (`en` and `pt` blocks).
+- To take the button down (sold out, form closed), delete the `<div className="highlight">` block in `src/components/2027/Hero.tsx`.
+
 ### Social Links
 
 Edit `src/constants/2027/social-links.ts`. It holds one list per language, so change both:

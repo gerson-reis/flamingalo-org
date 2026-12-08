@@ -17,6 +17,8 @@ export const ui = {
     
     'hero.title': 'Cabaret Chaotica',
     'hero.location': 'Alentejo, Portugal',
+    'hero.getFlickets': 'Get Flickets',
+    'hero.flicketsNote': "First fill in the pre-flight form. You'll then receive the link to buy your flickets.",
     'site.description': 'The pink-feathered Burning Man-inspired event in Portugal',
     'footer.iconsCredit': 'Icons:',
     'edition.dates.2025': 'April 30 – May 5, 2025',
@@ -116,6 +118,8 @@ export const ui = {
     
     'hero.title': 'Cabaret Chaotica',
     'hero.location': 'Alentejo, Portugal',
+    'hero.getFlickets': 'Garantir flickets',
+    'hero.flicketsNote': 'Primeiro, preencha o formulário "pre-flight". Depois receberá o link para comprar os seus flickets.',
     'site.description': 'O evento de penas cor-de-rosa inspirado no Burning Man, em Portugal',
     'footer.iconsCredit': 'Ícones:',
     'edition.dates.2025': '30 de abril – 5 de maio de 2025',
