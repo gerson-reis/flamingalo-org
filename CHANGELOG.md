@@ -1,6 +1,6 @@
 # Changelog - Flamingalo Project
 
-## [Unreleased] – Get Flickets button
+## 2026-12-11 – Get Flickets button
 
 - The 2027 hero (homepage and `/2027`, English and Portuguese) has a "Get Flickets" / "Garantir flickets" button that opens the Flamingalo pre-flight form 2027 in a new tab, in the site's original animated pink button style.
 - A short note under the button explains the two steps: fill in the pre-flight form first, then receive the link to buy flickets. Portuguese text reviewed by a native European Portuguese speaker.
