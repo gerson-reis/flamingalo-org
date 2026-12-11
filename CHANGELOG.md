@@ -1,5 +1,9 @@
 # Changelog - Flamingalo Project
 
+## 2026-12-11 – Survival Guide note
+
+- The note under the 2027 Survival Guide button said it opens the 2026 guide; the button opens the 2025 guide, so the note now says 2025 (English and Portuguese). The 2026 guide is still a draft.
+
 ## 2026-12-11 – Get Flickets button
 
 - The 2027 hero (homepage and `/2027`, English and Portuguese) has a "Get Flickets" / "Garantir flickets" button that opens the Flamingalo pre-flight form 2027 in a new tab, in the site's original animated pink button style.

@@ -101,7 +101,7 @@ export const ui = {
     'survivalGuide.button2025': 'Survival Guide 2025',
     'survivalGuide.button2026': 'Survival Guide 2026',
     'survivalGuide.button2027': 'Survival Guide 2027',
-    'survivalGuide.comingSoon2027': 'The 2027 guide is coming soon – meanwhile, this button opens the 2026 guide.',
+    'survivalGuide.comingSoon2027': 'The 2027 guide is coming soon – meanwhile, this button opens the 2025 guide.',
     
     'getInvolved.title': 'Get Involved',
     'getInvolved.paragraph1': 'Join us to hatch this wonderling of co-creation from a nest of fire and see it take flight.',
@@ -202,7 +202,7 @@ export const ui = {
     'survivalGuide.button2025': 'Guia de Sobrevivência 2025',
     'survivalGuide.button2026': 'Guia de Sobrevivência 2026',
     'survivalGuide.button2027': 'Guia de Sobrevivência 2027',
-    'survivalGuide.comingSoon2027': 'O guia de 2027 estará disponível em breve – até lá, este botão abre o guia de 2026.',
+    'survivalGuide.comingSoon2027': 'O guia de 2027 estará disponível em breve – até lá, este botão abre o guia de 2025.',
     
     'getInvolved.title': 'Participe',
     'getInvolved.paragraph1': 'Junte-se a nós para eclodir esta maravilha de co-criação de um ninho de fogo e vê-la alçar voo.',
